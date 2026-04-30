@@ -1,7 +1,6 @@
 #!/bin/bash
 
 # Kubernetes Control Plane Node Reset Script
-# For node: cpsavan (172.16.4.58)
 
 set -e
 
