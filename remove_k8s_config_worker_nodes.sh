@@ -1,7 +1,6 @@
 #!/bin/bash
 
 # Kubernetes Worker Node Reset Script
-# For nodes: node1savan (172.16.4.41), node2savan (172.16.4.42)
 
 set -e
 
